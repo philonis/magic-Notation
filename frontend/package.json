@@ -1,0 +1,21 @@
+{
+  "name": "amt-frontend",
+  "version": "1.0.0",
+  "description": "自动音乐转谱系统前端",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server public -p 3000 -o",
+    "dev": "http-server public -p 3000 -o -c-1"
+  },
+  "keywords": [
+    "amt",
+    "music",
+    "transcription",
+    "vexflow"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

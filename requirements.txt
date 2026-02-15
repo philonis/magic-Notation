@@ -1,0 +1,27 @@
+# Core Dependencies
+fastapi
+uvicorn
+python-multipart
+websockets
+
+# Audio Processing
+librosa
+pydub
+numpy
+scipy
+
+# AI Inference
+onnxruntime
+
+# Music Processing
+music21
+
+# Task Queue
+celery
+redis
+
+# Storage
+boto3
+
+# Frontend (will be installed via npm)
+# vexflow==4.0.4
